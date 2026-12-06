@@ -1,0 +1,21 @@
+product_id,product_name,category,size,unit_cost,unit_price
+P001,Ceramic White Gloss,Ceramic,40x40,650,950
+P002,Ceramic Grey Matte,Ceramic,40x40,700,1000
+P003,Porcelain Marble White,Porcelain,60x60,1200,1700
+P004,Porcelain Black Gloss,Porcelain,60x60,1350,1900
+P005,Granite Floor Tile,Granite,60x60,1500,2100
+P006,Wood Effect Brown,Porcelain,20x100,1100,1550
+P007,Bathroom Anti-Slip,Ceramic,30x30,500,750
+P008,Kitchen Wall Tile,Ceramic,30x60,550,800
+P009,Outdoor Stone Tile,Outdoor,50x50,900,1300
+P010,Ivory Ceramic,Ceramic,40x40,600,900
+P011,Luxury Marble Beige,Porcelain,60x120,1600,2300
+P012,Porcelain Silver Grey,Porcelain,60x60,1300,1850
+P013,Decorative Mosaic,Decorative,30x30,850,1250
+P014,Terracotta Rustic,Ceramic,40x40,580,850
+P015,Polished Cream Tile,Porcelain,60x60,1250,1800
+P016,Slate Effect Black,Outdoor,50x50,950,1400
+P017,Large Format White,Porcelain,80x80,1800,2500
+P018,Blue Ceramic Tile,Ceramic,30x30,520,780
+P019,Textured Sandstone,Outdoor,50x50,1000,1450
+P020,Premium Marble Grey,Porcelain,60x120,1700,2400
